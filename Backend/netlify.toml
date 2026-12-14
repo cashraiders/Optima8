@@ -1,0 +1,6 @@
+[build]
+  command = "node --check netlify/server/index.mjs"
+  publish = "public"
+
+[build.environment]
+  NODE_VERSION = "24"

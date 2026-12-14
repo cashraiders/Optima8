@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blue Hour · Kitchen Dispatch</title>
+<style>
+:root { color-scheme: dark; font: 16px system-ui; background: #10141c; color: #edf4ff }
+body { max-width: 34rem; margin: 20vh auto; padding: 2rem; border-top: 3px solid #87bbff }
+h1 { font-size: clamp(2.5rem, 11vw, 5rem); margin: .4em 0; letter-spacing: -.06em }
+small { color: #98caff; font: .85rem ui-monospace, monospace; letter-spacing: .12em }
+p { color: #acc1dc; line-height: 1.5 }
+</style>
+<main><small>BLUE HOUR / STEAK CLUB</small><h1>Kitchen dispatch</h1><p id="status" role="status">Connecting to the pass…</p></main>
+<script type="module">
+const line = document.querySelector('#status');
+const socket = new WebSocket(`${location.protocol === 'https:' ? 'wss:' : 'ws:'}//${location.host}/api/dispatch`);
+socket.onopen = () => socket.send('subscribe/1');
+socket.onmessage = ({ data }) => {
+  const { dispatch } = JSON.parse(data);
+  line.textContent = `${dispatch.title}. ${dispatch.detail} House bonus · ${dispatch.bonus} points.`;
+};
+socket.onclose = () => { line.textContent = 'The live dispatch is offline. Refresh to reconnect.'; };
+</script>
+</html>

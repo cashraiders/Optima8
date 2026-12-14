@@ -1,0 +1,11 @@
+[
+  { "title": "The Window Table", "detail": "Serve two orders in one shift for the first guests of the evening.", "target": 2, "bonus": 45 },
+  { "title": "Kitchen Confidential", "detail": "Serve three orders in one shift for the visiting kitchen crew.", "target": 3, "bonus": 70 },
+  { "title": "The Late Seating", "detail": "Serve two orders in one shift for the jazz quartet after their set.", "target": 2, "bonus": 50 },
+  { "title": "A Table for One", "detail": "Serve one order in a shift for the diner at the corner of the bar.", "target": 1, "bonus": 30 },
+  { "title": "The Press Table", "detail": "Serve three orders in one shift for the evening paper’s dining desk.", "target": 3, "bonus": 75 },
+  { "title": "The Corner Booth", "detail": "Serve two orders in one shift for a pair of house regulars.", "target": 2, "bonus": 45 },
+  { "title": "After the Curtain", "detail": "Serve three orders in one shift for the cast after closing night.", "target": 3, "bonus": 65 },
+  { "title": "The Opening Bell", "detail": "Serve one order in a shift before the first full seating.", "target": 1, "bonus": 35 },
+  { "title": "Midnight Supper", "detail": "Serve two orders in one shift for the crew on the night train.", "target": 2, "bonus": 55 }
+]
